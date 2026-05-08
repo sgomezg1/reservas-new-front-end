@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import type { Sala } from "../../interfaces/public-sala.interface";
-import InstrumentList from "../instrument-list/instrumentList";
+import InstrumentList from "../instrument-list/instrument-list";
 
 interface EventsProps {
 	room: Sala;
@@ -9,7 +9,7 @@ interface EventsProps {
 export const Event = ({ room }: EventsProps) => {
 	return (
 		<div className="container transform cursor-pointer overflow-hidden rounded-md border">
-			<Link to={`/sala/${room.slug}`}>
+			<Link to={`/${room.slug}`}>
 				<div className="flex flex-col items-center justify-center p-4 border-b w-full">
 					<img
 						src={room.foto_sala}

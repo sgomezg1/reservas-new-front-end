@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { roomsHomePageAction } from "../../actions/rooms-home-page.action";
+import { roomsHomePageAction } from "../../hooks/rooms-home-page.action";
 import type { Sala } from "../../interfaces/public-sala.interface";
 import { Event } from "./event";
 
@@ -25,7 +25,7 @@ export const Events = () => {
 	if (loading) return <h2>No hay salas disponibles en el momento</h2>;
 	return (
 		<>
-			<div className="mx-auto py-20 grid w-full max-w-7xl gap-4 sm:grid-cols-1 md:grid-cols-2 xl:grid-cols-2">
+			<div className="mx-auto py-20 grid w-full max-w-7xl gap-4 sm:grid-cols-1 md:grid-cols-3 xl:grid-cols-3">
 				{rooms.map((room) => (
 					<Event key={room.id_sala} room={room} />
 				))}

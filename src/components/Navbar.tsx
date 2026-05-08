@@ -6,7 +6,7 @@ export default function Navbar() {
 		<>
 			<header className="my-4 w-full px-3 text-sm not-has-[nav]:hidden">
 				<nav className="flex w-full items-center justify-between gap-4">
-					<Link to="" className="flex items-center gap-2.5">
+					<Link to="/" className="flex items-center gap-2.5">
 						<CorporateIcon />
 					</Link>
 
